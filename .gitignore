@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# База данных 
+*.db
+*.sqlite
+
+# Среда разработки
+.vscode/
+.idea/
+*.swp
